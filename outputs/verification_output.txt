@@ -1,0 +1,14 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC0026.lean ===
+'StaticTorus.energy_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.open_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.pohozaev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.profile_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.mode_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.strict_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.zero_flux_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticTorus.higher_modes_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc0026.py) ===
+PASS 8 symbolic identities and 3 polynomial negative controls
+PASS 6000 fibers (2216 open, 185 exact boundary controls)
+PASS 64 static metric jets, 1024 Ricci and 256 divergence components, 521 sign controls
